@@ -18,6 +18,7 @@ TocOpen: false
 ---
 ## Context & Objectives
 
+These notes capture my key takeaways from a TryHackMe module on web application security. Rather than diving straight into heavy exploitation, the goal here is to map out the bigger picture: how attackers target both end-user browsers and backend servers, what traces those attacks leave behind, and how defensive layers fit together. We walk through common client-side and server-side threats, inspect a multi-stage intrusion across access logs and Wireshark captures, and wrap up with how Web Application Firewalls (WAFs) filter malicious traffic at Layer 7.
 ## Client-Side Attacks
 
 Client-side attacks rely solely on exploiting users behavior or end-user devices without directly attacking web servers. Often, targeting users is much easier than trying to compromise heavily secured company servers. These types of attacks can result in stealing valuable customer data or session cookies. 
