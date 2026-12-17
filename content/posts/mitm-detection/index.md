@@ -104,6 +104,3 @@ While training labs occasionally conflate DNS spoofing with SSL stripping, I’v
 `http.location contains "http://"` - Specifically looks for redirect headers that are pointing the browser to an insecure HTTP URL.
 
 `http.response.code == 301 || http.response.code == 302` - Filters for HTTP redirects. After finding a redirect, it's crucial to right-click and follow the TCP stream to see if the attacker modified the `Location` header to point to an `http://` address instead of `https://`
-
-
-``
